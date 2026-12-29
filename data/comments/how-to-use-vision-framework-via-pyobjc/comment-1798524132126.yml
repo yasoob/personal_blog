@@ -1,0 +1,8 @@
+_id: 63876750-034d-11f2-8229-b94a3fe3851b
+_parent: 'https://yasoob.me/posts/how-to-use-vision-framework-via-pyobjc/'
+name: Junwei
+email: 673af97080564e436d8ae4abca923bf9
+reply_to: ''
+comment: "Great walkthrough on wiring `VNRecognizeTextRequest` through PyObjC. One edge case we ran into when running OCR pipelines on compressed screen-recording frames (like 360p Zoom/Teams cloud recordings) is the temptation to run AI video super-resolution before OCR.\r\n\r\nIn our controlled 4-tier font survival test (`36px` down to `9px` UI/CLI text compressed to `640x360 @ 350 kbps` and upscaled via temporal FlashVSR to `1080p`), local edge contrast jumped 3.72x and `36px` bold headings reached 98% character accuracy, but `<=14px` terminal/SQL text suffered `<15%` character accuracy because generative SR hallucinates plausible-looking pseudo-glyphs. For small code fonts, feeding unscaled frames directly to Vision's `Accurate` path (or capturing natively at 1440p/4K) avoids false-positive OCR tokens. *(Disclosure: I build VideoEnhancer — full [screen-recording font survival benchmark](https://videoenhancer.app/blog/fix-blurry-zoom-screen-recording-video) here).*"
+name_try: ''
+date: '2026-12-29T06:02:12.123Z'
